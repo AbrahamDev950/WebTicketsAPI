@@ -1,0 +1,46 @@
+
+# IDE
+.idea/
+.vs/
+.vscode/
+*.sln.iml
+*.user
+*.userprefs
+*.suo
+
+# Build
+**/bin/
+**/obj/
+**/debug/
+**/release/
+publish/
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+
+# NuGet
+.nuget/
+
+# Docker local
+.docker/
+
+# Archives
+*.zip
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
