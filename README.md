@@ -25,6 +25,23 @@ Puedes acceder a la documentación interactiva y probar directamente las operaci
 > **Nota:** Esta es una API de demostración pública. Utiliza únicamente información de prueba; evita introducir datos personales o confidenciales.
 
 ---
+## Capturas de pantalla
+
+### Swagger UI
+![Swagger UI](docs/screenshots/Swagger.png)
+
+### GET: Obtener todos los tickets (200 OK)
+![GET todos los tickets](docs/screenshots/GetAll200.png)
+
+### POST: Crear un ticket (201 Created)
+![POST crear ticket](docs/screenshots/Post201.png)
+
+### PUT: Actualizar un ticket (200 OK)
+![PUT actualizar ticket](docs/screenshots/put200.png)
+
+### DELETE: Eliminar un ticket (204 No Content)
+![DELETE eliminar ticket](docs/screenshots/Delete204.png)
+---
 
 ## Características principales
 
